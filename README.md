@@ -2,7 +2,7 @@
 
 A desktop weather application built in Java/JavaFX that combines **7-day forecast** and **5-day historical weather** data for any U.S. ZIP code.
 
-## Resume Showcase
+## About
 
 - Built a JavaFX desktop app using an MVC-style structure (`WxMain`, `WxController`, `WxModel`).
 - Integrated two external APIs (OpenWeather + Weatherbit) and normalized their responses into a single UI flow.
