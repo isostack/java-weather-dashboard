@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="451.0" prefWidth="796.0" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="WxController">
+   <children>
+      <ImageView fitHeight="451.0" fitWidth="796.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@backgroundblur.jpg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="52.0" layoutX="-2.0" layoutY="28.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="761.0">
+         <fill>
+            <LinearGradient endX="0.29857819905213273" endY="1.0" startX="0.2938388625592417" startY="0.966824644549763">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.47514620423316956" green="0.6375487446784973" blue="0.7894737124443054" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill>
+      </Rectangle>
+      <TextField fx:id="txtZipcode" layoutX="76.0" layoutY="40.0" prefHeight="28.0" prefWidth="109.0" promptText="US ZIPCODE">
+         <font>
+            <Font name="Impact" size="15.0" />
+         </font>
+      </TextField>
+      <Label layoutX="245.0" layoutY="31.0" prefHeight="45.0" prefWidth="402.0" text="5 DAY HISTORICAL WEATHER">
+         <font>
+            <Font name="Impact" size="36.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnGetWx2" layoutX="190.0" layoutY="41.0" mnemonicParsing="false" onAction="#handleButtonAction" prefHeight="25.0" prefWidth="35.0" text="▶" />
+      <Pane layoutX="103.0" layoutY="134.0" prefHeight="252.0" prefWidth="91.0">
+         <children>
+            <GridPane layoutY="1.0" prefHeight="252.0" prefWidth="91.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints maxHeight="61.0" minHeight="10.0" prefHeight="19.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="104.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="96.0" minHeight="10.0" prefHeight="28.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="58.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="37.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <ImageView fx:id="iconWx1h" fitHeight="80.0" fitWidth="93.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1" />
+                  <Label fx:id="lblDay1h" alignment="CENTER" prefHeight="12.0" prefWidth="91.0" style="-fx-background-color: white;" text="DAY" textAlignment="CENTER">
+                     <font>
+                        <Font name="Impact" size="19.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblConditions1h" alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="26.0" prefWidth="91.0" style="-fx-background-color: white;" text="Conditions" textAlignment="CENTER" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="Impact" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblHigh1h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="58.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textFill="WHITE" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="Impact" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblLow1h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="35.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textAlignment="CENTER" textFill="WHITE" GridPane.rowIndex="4">
+                     <font>
+                        <Font name="Impact" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+         </children>
+      </Pane>
+      <Pane layoutX="203.0" layoutY="134.0" prefHeight="252.0" prefWidth="91.0">
+         <children>
+            <GridPane layoutY="1.0" prefHeight="252.0" prefWidth="91.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints maxHeight="61.0" minHeight="10.0" prefHeight="19.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="104.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="96.0" minHeight="10.0" prefHeight="28.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="58.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="37.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <ImageView fx:id="iconWx2h" fitHeight="80.0" fitWidth="93.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1" />
+                  <Label fx:id="lblDay2h" alignment="CENTER" prefHeight="12.0" prefWidth="91.0" style="-fx-background-color: white;" text="DAY" textAlignment="CENTER">
+                     <font>
+                        <Font name="Impact" size="19.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblConditions2h" alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="26.0" prefWidth="91.0" style="-fx-background-color: white;" text="Conditions" textAlignment="CENTER" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="Impact" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblHigh2h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="58.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textFill="WHITE" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="Impact" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblLow2h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="35.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textAlignment="CENTER" textFill="WHITE" GridPane.rowIndex="4">
+                     <font>
+                        <Font name="Impact" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+         </children>
+      </Pane>
+      <Pane layoutX="303.0" layoutY="134.0" prefHeight="252.0" prefWidth="91.0">
+         <children>
+            <GridPane layoutY="1.0" prefHeight="252.0" prefWidth="91.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints maxHeight="61.0" minHeight="10.0" prefHeight="19.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="104.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="96.0" minHeight="10.0" prefHeight="28.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="58.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="37.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <ImageView fx:id="iconWx3h" fitHeight="80.0" fitWidth="93.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1" />
+                  <Label fx:id="lblDay3h" alignment="CENTER" prefHeight="12.0" prefWidth="91.0" style="-fx-background-color: white;" text="DAY" textAlignment="CENTER">
+                     <font>
+                        <Font name="Impact" size="19.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblConditions3h" alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="26.0" prefWidth="91.0" style="-fx-background-color: white;" text="Conditions" textAlignment="CENTER" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="Impact" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblHigh3h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="58.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textFill="WHITE" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="Impact" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblLow3h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="35.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textAlignment="CENTER" textFill="WHITE" GridPane.rowIndex="4">
+                     <font>
+                        <Font name="Impact" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+         </children>
+      </Pane>
+      <Pane layoutX="403.0" layoutY="134.0" prefHeight="252.0" prefWidth="91.0">
+         <children>
+            <GridPane layoutY="1.0" prefHeight="252.0" prefWidth="91.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints maxHeight="61.0" minHeight="10.0" prefHeight="19.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="104.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="96.0" minHeight="10.0" prefHeight="28.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="58.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="37.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <ImageView fx:id="iconWx4h" fitHeight="80.0" fitWidth="93.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1" />
+                  <Label fx:id="lblDay4h" alignment="CENTER" prefHeight="12.0" prefWidth="91.0" style="-fx-background-color: white;" text="DAY" textAlignment="CENTER">
+                     <font>
+                        <Font name="Impact" size="19.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblConditions4h" alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="26.0" prefWidth="91.0" style="-fx-background-color: white;" text="Conditions" textAlignment="CENTER" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="Impact" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblHigh4h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="58.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textFill="WHITE" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="Impact" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblLow4h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="35.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textAlignment="CENTER" textFill="WHITE" GridPane.rowIndex="4">
+                     <font>
+                        <Font name="Impact" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+         </children>
+      </Pane>
+      <Pane layoutX="503.0" layoutY="134.0" prefHeight="252.0" prefWidth="91.0">
+         <children>
+            <GridPane layoutY="1.0" prefHeight="252.0" prefWidth="91.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints maxHeight="61.0" minHeight="10.0" prefHeight="19.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="104.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="96.0" minHeight="10.0" prefHeight="28.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="58.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="37.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <ImageView fx:id="iconWx5h" fitHeight="80.0" fitWidth="93.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1" />
+                  <Label fx:id="lblDay5h" alignment="CENTER" prefHeight="12.0" prefWidth="91.0" style="-fx-background-color: white;" text="DAY" textAlignment="CENTER">
+                     <font>
+                        <Font name="Impact" size="19.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblConditions5h" alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="26.0" prefWidth="91.0" style="-fx-background-color: white;" text="Conditions" textAlignment="CENTER" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="Impact" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblHigh5h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="58.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textFill="WHITE" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="Impact" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblLow5h" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="35.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textAlignment="CENTER" textFill="WHITE" GridPane.rowIndex="4">
+                     <font>
+                        <Font name="Impact" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+         </children>
+      </Pane>
+      <Pane layoutX="603.0" layoutY="134.0" prefHeight="252.0" prefWidth="91.0">
+         <children>
+            <GridPane layoutY="1.0" prefHeight="252.0" prefWidth="91.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints maxHeight="61.0" minHeight="10.0" prefHeight="19.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="104.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="96.0" minHeight="10.0" prefHeight="28.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="58.0" vgrow="SOMETIMES" />
+                  <RowConstraints maxHeight="121.0" minHeight="10.0" prefHeight="37.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <ImageView fx:id="iconWx1f" fitHeight="80.0" fitWidth="93.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1" />
+                  <Label fx:id="lblDay1f" alignment="CENTER" prefHeight="12.0" prefWidth="91.0" style="-fx-background-color: rgb(250,214,116);" text="DAY" textAlignment="CENTER">
+                     <font>
+                        <Font name="Impact" size="19.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblConditions1f" alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="26.0" prefWidth="91.0" style="-fx-background-color: white;" text="Conditions" textAlignment="CENTER" GridPane.rowIndex="2">
+                     <font>
+                        <Font name="Impact" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblHigh1f" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="58.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textFill="WHITE" GridPane.rowIndex="3">
+                     <font>
+                        <Font name="Impact" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblLow1f" alignment="CENTER" layoutX="10.0" layoutY="138.0" prefHeight="35.0" prefWidth="91.0" style="-fx-background-color: blue;" text="00" textAlignment="CENTER" textFill="WHITE" GridPane.rowIndex="4">
+                     <font>
+                        <Font name="Impact" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </GridPane>
+         </children>
+      </Pane>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="23.0" layoutX="103.0" layoutY="388.0" stroke="BLACK" strokeType="INSIDE" width="593.0" />
+      <Label layoutX="108.0" layoutY="388.0" prefHeight="23.0" prefWidth="517.0" text="Weather Dashboard">
+         <font>
+            <Font name="Agency FB" size="16.0" />
+         </font>
+      </Label>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="35.0" layoutY="79.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="250.0">
+         <fill>
+            <LinearGradient endX="0.838862559241706" endY="1.0" startX="0.8293838862559241" startY="0.9715639810426541">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.47514620423316956" green="0.6375487446784973" blue="0.7894737124443054" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.4758000075817108" green="0.6380400061607361" blue="0.7799999713897705" opacity="0.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill>
+      </Rectangle>
+      <Label fx:id="lblCity" layoutX="79.0" layoutY="68.0" prefHeight="45.0" prefWidth="132.0" text="City">
+         <font>
+            <Font name="Impact" size="17.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="Logo2" fitHeight="45.0" fitWidth="54.0" layoutX="10.0" layoutY="46.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@openweathermapslogo.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="73.0" fitWidth="126.0" layoutX="648.0" layoutY="20.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@usaflag.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="286.0" layoutY="418.0" mnemonicParsing="false" onAction="#switchToScene1" prefHeight="25.0" prefWidth="186.0" text="VIEW WEATHER FORECAST" />
+   </children>
+</AnchorPane>
